@@ -1,0 +1,6 @@
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyKho_Bai2\bin\Debug\QuanLyKho_Bai2.exe
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyKho_Bai2\bin\Debug\QuanLyKho_Bai2.pdb
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyKho_Bai2\obj\Debug\QuanLyKho_Bai2.csproj.AssemblyReference.cache
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyKho_Bai2\obj\Debug\QuanLyKho_Bai2.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyKho_Bai2\obj\Debug\QuanLyKho_Bai2.exe
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyKho_Bai2\obj\Debug\QuanLyKho_Bai2.pdb

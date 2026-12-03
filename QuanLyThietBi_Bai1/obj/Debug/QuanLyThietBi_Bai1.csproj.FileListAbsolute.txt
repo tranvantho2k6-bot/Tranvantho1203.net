@@ -1,0 +1,6 @@
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyThietBi_Bai1\bin\Debug\QuanLyThietBi_Bai1.exe
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyThietBi_Bai1\bin\Debug\QuanLyThietBi_Bai1.pdb
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyThietBi_Bai1\obj\Debug\QuanLyThietBi_Bai1.csproj.AssemblyReference.cache
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyThietBi_Bai1\obj\Debug\QuanLyThietBi_Bai1.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyThietBi_Bai1\obj\Debug\QuanLyThietBi_Bai1.exe
+C:\Users\LOQ\Downloads\WinForms_3Bai\QuanLyThietBi_Bai1\obj\Debug\QuanLyThietBi_Bai1.pdb
